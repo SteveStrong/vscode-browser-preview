@@ -197,8 +197,8 @@
     "@types/react-dom": "16.0.11",
     "husky": "^1.3.1",
     "prettier": "^1.16.1",
-    "pretty-quick": "^1.10.0",
-    "react-scripts": "2.1.3",
+    "pretty-quick": "^4.2.2",
+    "react-scripts": "5.0.1",
     "typescript": "3.2.2",
     "vscode": "^1.1.17"
   },
